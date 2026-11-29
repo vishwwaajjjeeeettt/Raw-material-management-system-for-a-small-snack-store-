@@ -4,45 +4,45 @@ A simple inventory management system built for a local vada shop to replace manu
 
 Features
 
-Track raw materials and available stock.
+1.Track raw materials and available stock.
 
-Manage purchases and suppliers.
+2.Manage purchases and suppliers.
 
-Record daily usage and wastage.
+3.Record daily usage and wastage.
 
-Manage recipes and production batches.
+4.Manage recipes and production batches.
 
-Track expiry dates and ingredient costs.
+5.Track expiry dates and ingredient costs.
 
-Generate inventory and expense reports.
+6.Generate inventory and expense reports.
 
-Built With
+--* Built With *--
 
-PHP 8
+1.PHP 8
 
-MySQL
+2.MySQL
 
-HTML, CSS & JavaScript
+3.HTML, CSS & JavaScript
 
-Bootstrap 5
+4.Bootstrap 5
 
-XAMPP
+5.XAMPP
 
-Running Locally
+----Running Locally-----
 
-Install and start Apache and MySQL using XAMPP.
+1.Install and start Apache and MySQL using XAMPP.
 
-Place the project folder inside htdocs.
+2.Place the project folder inside htdocs.
 
-Import database/schema.sql into phpMyAdmin.
+3.Import database/schema.sql into phpMyAdmin.
 
-Configure your database credentials in config/config.php.
+4.Configure your database credentials in config/config.php.
 
-Open http://localhost/project in your browser.
+5.Open http://localhost/project in your browser.
 
-Complete the initial setup and create your owner account.
+6.Complete the initial setup and create your owner account.
 
-Note
+----Note----
 
 This application is designed to run locally on the shop's computer. It does not require cloud hosting or a constant internet connection.
 
